@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Motivational Turd 💩</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>The Motivational Turd</h1>
+        <p class="subtitle">Flush for wisdom from the depths...</p>
+        
+        <div class="toilet-container">
+            <!-- The Turd (hidden initially) -->
+            <div class="turd" id="turd">
+                <div class="turd-emoji">💩</div>
+                <div class="speech-bubble" id="speech-bubble">
+                    <p id="quote">Click the handle to flush!</p>
+                </div>
+            </div>
+            
+            <!-- The Toilet -->
+            <div class="toilet">
+                <div class="tank">
+                    <div class="handle-container">
+                        <button class="handle" id="flush-handle" aria-label="Flush the toilet">
+                            <div class="handle-arm"></div>
+                            <div class="handle-grip"></div>
+                        </button>
+                    </div>
+                </div>
+                <div class="bowl">
+                    <div class="bowl-inner">
+                        <div class="water" id="water"></div>
+                    </div>
+                    <div class="bowl-rim"></div>
+                </div>
+                <div class="base"></div>
+            </div>
+        </div>
+        
+        <p class="flush-count">Flushes of wisdom: <span id="flush-count">0</span></p>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
